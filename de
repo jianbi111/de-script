@@ -1,0 +1,162 @@
+[熟肉块]\\\
+[熟牛排]\\\
+[[Select Pattern]]=[选择图案]
+
+WindUI:Popup({
+[[[[Sphere]]=[球形]]
+[项链]]=[
+[“Meteor”]=“流星”
+[旋转速度]]=“you you”
+        {
+[[图案大小]]=[图案大小]
+[“Auto Form Pattern”]=[自动形成图案]
+[整蛊朋友]=“bilomal”
+        },
+        {
+[选择攻击玩家]]=“you you you”
+[无]=[]
+[自动捕熊陷阱攻击]]=“you you you you”
+[“Hitbox”]=[打击盒]
+                createUI()
+            end,
+[Show Hitbox]=[显示打击盒]
+        }
+    }
+})
+[Wolf Hitbox]=[狼打击盒]
+[兔子 Hitbox]=[you Hitbox]
+Author=“尊贵的”..game.Players.localPlayer.Name..[尊贵的]
+Folder = "Premium",
+Size = UDim2.fromOffset(550, 320),
+图标=“调色板”，
+Author=“尊贵的”..game.Players.localPlayer.Name..[尊贵的]
+[不延迟捕鱼]]=“you you”
+钮扣={
+[“兔子Hitbox”]=“兔子打击盒”，
+函数 createUI（）
+本地窗口=WindUI:CreateWindow{
+标题=“碎片轨道”，
+        },
+图标=“调色板”，
+Author=“尊贵的”..game.Players.localPlayer.Name..[尊贵的]
+    })
+
+    Window:Tag({
+Folder = "Premium",
+Size = UDim2.fromOffset(550, 320),
+    })
+
+    Window:EditOpenButton({
+[“不延迟捕鱼”]=“无延迟钓鱼”，
+钮扣={
+标题=“碎片轨道”，
+图标=“调色板”，
+[“无限健康”]=“无限血”，
+[“无限耐力”]=“无限耐力”，
+[“适应所有武器”]=“适应所有的武器”，
+[“攻击方法”]=“攻击方式”，
+[“Range”]=“范围”，
+        ),
+[“Select Pattern”]=“选择图案”
+    })
+    
+[[“Sphere”]=[球形]
+[项链]]=“you”
+标题=“碎片轨道”，
+图标=“调色板”，
+    ["Infinite Health"] = "无限血",
+[生肉块]]=
+[生牛排]\\\
+[熟肉块]\\\
+[熟牛排]\\\
+[[Select Pattern]]=[选择图案]
+[[[[Sphere]]=[球形]]
+[项链]]=“你”
+[“Meteor”]=“流星”
+[旋转速度]]=“you you”
+[[Pattern Size]]=[图案大小]
+[“Auto Form Pattern”]=[自动形成图案]
+[整蛊朋友]=“bilomal”
+[选择攻击玩家]]=“you you you”
+[[[无]]=[无]
+[自动捕熊陷阱攻击]]=“you you you you”
+[“Hitbox”]=[打击盒]
+[Show Hitbox]=[显示打击盒]
+[Wolf Hitbox]=[狼打击盒]
+[兔子 Hitbox]=[you Hitbox]
+Author=“尊贵的”..game.Players.localPlayer.Name..[尊贵的]
+Folder = "Premium",
+Size = UDim2.fromOffset(550, 320),
+图标=“调色板”，
+Author=“尊贵的”..game.Players.localPlayer.Name..[尊贵的]
+[不延迟捕鱼]]=“you you”
+钮扣={
+[生肉块]\\\
+[生牛排]\\\
+[熟肉块]\\\
+[熟牛排]\\\
+[[Select Pattern]]=[选择图案]
+[[[[Sphere]]=[球形]]
+[项链]]=[
+[“Meteor”]=“流星”
+[旋转速度]]=“you you”
+[[图案大小]]=[图案大小]
+[“Auto Form Pattern”]=[自动形成图案]
+[整蛊朋友]=“bilomal”
+[选择攻击玩家]]=“you you you”
+[无]=[]
+[自动捕熊陷阱攻击]]=“you you you you”
+[“Hitbox”]=[打击盒]
+[Show Hitbox]=[显示打击盒]
+[Wolf Hitbox]=[狼打击盒]
+[兔子 Hitbox]=[you Hitbox]
+Author=“尊贵的”..game.Players.localPlayer.Name..[尊贵的]
+Folder = "Premium",
+Size = UDim2.fromOffset(550, 320),
+图标=“调色板”，
+Author=“尊贵的”..game.Players.localPlayer.Name..[尊贵的]
+[不延迟捕鱼]]=“you you”
+钮扣={
+[“Meteor”]=“流星”
+[旋转速度]]=“you you”
+[[Pattern Size]]=[图案大小]
+变体=“次要”，
+Title=[执行]
+[“Auto Form Pattern”]=[自动形成图案]
+[整蛊朋友]=“bilomal”
+[选择攻击玩家]]=“you you you”
+[[[无]]=[无]
+确认=属实
+[自动捕熊陷阱攻击]]=“you you you you”
+[“Hitbox”]=[打击盒]
+[Show Hitbox]=[显示打击盒]
+Strokedi厚=3，
+本地窗口=WindUI:CreateWindow{
+[Wolf Hitbox]=[狼打击盒]
+[兔子 Hitbox]=[you Hitbox]
+[邪教 Hitbox]=[
+[“everythinghtbox”]=“所有东西打击盒”
+[“Auto Cook Food”]=“自动烹饪食物”
+[“精选烹饪食物”]=“you you you”
+[范围大小]]=“you you”
+[“Salmon”]=“三文鱼”
+[“Meteor”]=“流星”
+[旋转速度]]=“you you”
+[“Pattern Size”]=“图案大小”
+[“Auto Form Pattern”]=“自动形成图案”
+[整蛊朋友]=“百万”
+[“选择攻击玩家”]=“you you you”
+[[[None]]=[无]
+[“自动捕熊陷阱攻击”]=“you you you you”
+[“Hitbox”]=“打击盒”
+[Show Hitbox]=[显示打击盒]
+[“Wolf Hitbox”]=“狼打击盒”
+[兔子 Hitbox]=[兔子 Hitbox]
+[“邪教Hitbox”]=[邪教徒打击盒]
+[“everythinghtbox”]=“所有东西打击盒”
+[范围大小]]=“you you”
+[滑动调整]]=“you you”
+[“Food”]=“食物”
+[收集食物]]=“you you”
+[选择要收集的食物（com）]=[**********************************************************************************************************************************************************************************************
+-由神青周游[]
